@@ -3,12 +3,12 @@ entries:
   my-sre-app-chart:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-02-18T11:44:13.520258757-06:00"
+    created: "2026-02-18T12:35:14.644255776-06:00"
     description: A Helm chart for Kubernetes
-    digest: c2ce6eae7b1b75e34d65ea3db8d1e282ebc6bcfa34e95b1652630d98bcd77c5d
+    digest: f892ee2ca536d39f1672259938c7064992fc3d89471a8a8e1cfe43a6b57397fd
     name: my-sre-app-chart
     type: application
     urls:
     - https://Cordero-Jose.github.io/my-sre-training-charts/my-sre-app-chart-0.1.0.tgz
     version: 0.1.0
-generated: "2026-02-18T11:44:13.51681958-06:00"
+generated: "2026-02-18T12:35:14.642988918-06:00"
